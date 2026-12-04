@@ -3,7 +3,7 @@ module github.com/jjheffernan/BambuFarmer/services/edge
 go 1.26.0
 
 require (
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/jjheffernan/BambuFarmer/packages/api v0.0.0
 	github.com/jjheffernan/BambuFarmer/packages/events v0.0.0
 	github.com/jjheffernan/BambuFarmer/packages/farm v0.0.0
